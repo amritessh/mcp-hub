@@ -246,7 +246,7 @@ npx mcp-hub install my-internal-server --registry https://your-internal-host/mcp
 The registry is the most valuable part — contributions of new MCP servers are very welcome.
 
 ```bash
-git clone https://github.com/your-org/mcp-hub
+git clone https://github.com/amritessh/mcp-hub
 cd mcp-hub
 npm install
 node dist/index.js list     # test with local registry
