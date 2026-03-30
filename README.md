@@ -29,8 +29,8 @@ Claude Code's real power comes from MCP servers — tools that let Claude intera
 ## Installation
 
 ```bash
-npx mcp-hub <command>              # run without installing
-npm install -g mcp-hub             # or install globally
+npx @amritessh/mcp-hub <command>              # run without installing
+npm install -g @amritessh/mcp-hub             # or install globally
 ```
 
 Requires Node.js 18+. No API keys needed.
@@ -42,7 +42,7 @@ Requires Node.js 18+. No API keys needed.
 ### Browse all available servers
 
 ```bash
-npx mcp-hub list
+npx @amritessh/mcp-hub list
 ```
 
 ```
@@ -66,15 +66,15 @@ The `[✓]` mark shows servers you've already installed.
 ### Search by keyword or tag
 
 ```bash
-npx mcp-hub search postgres
-npx mcp-hub search database
-npx mcp-hub search monitoring
+npx @amritessh/mcp-hub search postgres
+npx @amritessh/mcp-hub search database
+npx @amritessh/mcp-hub search monitoring
 ```
 
 ### See full details about a server
 
 ```bash
-npx mcp-hub show mcp-server-github
+npx @amritessh/mcp-hub show mcp-server-github
 ```
 
 ```
@@ -92,7 +92,7 @@ Install with: mcp-hub install mcp-server-github
 ### Install a server
 
 ```bash
-npx mcp-hub install mcp-server-postgres
+npx @amritessh/mcp-hub install mcp-server-postgres
 ```
 
 If the server requires environment variables, you'll be prompted:
@@ -123,13 +123,13 @@ Then it writes to `~/.claude/settings.json` (with a backup at `.bak`):
 ### List installed servers
 
 ```bash
-npx mcp-hub list --installed
+npx @amritessh/mcp-hub list --installed
 ```
 
 ### Uninstall a server
 
 ```bash
-npx mcp-hub uninstall mcp-server-postgres
+npx @amritessh/mcp-hub uninstall mcp-server-postgres
 ```
 
 ---
@@ -235,8 +235,8 @@ Open a pull request adding an entry to `registry/servers.json`:
 Organizations can host a private registry with internal MCP servers:
 
 ```bash
-npx mcp-hub list --registry https://your-internal-host/mcp-registry.json
-npx mcp-hub install my-internal-server --registry https://your-internal-host/mcp-registry.json
+npx @amritessh/mcp-hub list --registry https://your-internal-host/mcp-registry.json
+npx @amritessh/mcp-hub install my-internal-server --registry https://your-internal-host/mcp-registry.json
 ```
 
 ---

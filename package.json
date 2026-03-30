@@ -1,5 +1,5 @@
 {
-  "name": "mcp-hub",
+  "name": "@amritessh/mcp-hub",
   "version": "0.1.0",
   "description": "Community registry for MCP servers — install any MCP server into Claude Code with one command",
   "main": "dist/index.js",
