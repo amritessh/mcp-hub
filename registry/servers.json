@@ -1,0 +1,140 @@
+{
+  "version": "1",
+  "servers": [
+    {
+      "name": "mcp-server-postgres",
+      "description": "Query and inspect PostgreSQL databases — run SQL, list tables, describe schemas",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "$DATABASE_URL"],
+      "envVars": ["DATABASE_URL"],
+      "tags": ["database", "sql", "postgres"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres"
+    },
+    {
+      "name": "mcp-server-sqlite",
+      "description": "Read and write SQLite databases with full SQL support",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sqlite", "$DB_PATH"],
+      "envVars": ["DB_PATH"],
+      "tags": ["database", "sql", "sqlite"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite"
+    },
+    {
+      "name": "mcp-server-filesystem",
+      "description": "Give Claude access to read and write files on your local filesystem",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "$ALLOWED_DIR"],
+      "envVars": ["ALLOWED_DIR"],
+      "tags": ["filesystem", "files"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    },
+    {
+      "name": "mcp-server-github",
+      "description": "Interact with GitHub — search repos, read files, manage issues and PRs",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "envVars": ["GITHUB_TOKEN"],
+      "tags": ["github", "git", "vcs"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/github"
+    },
+    {
+      "name": "mcp-server-gitlab",
+      "description": "Interact with GitLab — manage repos, issues, merge requests, and CI pipelines",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-gitlab"],
+      "envVars": ["GITLAB_TOKEN", "GITLAB_URL"],
+      "tags": ["gitlab", "git", "vcs"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab"
+    },
+    {
+      "name": "mcp-server-slack",
+      "description": "Read Slack channels, search messages, and post replies",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-slack"],
+      "envVars": ["SLACK_BOT_TOKEN", "SLACK_TEAM_ID"],
+      "tags": ["slack", "messaging", "communication"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack"
+    },
+    {
+      "name": "mcp-server-brave-search",
+      "description": "Web search via Brave Search API — get real-time search results",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "envVars": ["BRAVE_API_KEY"],
+      "tags": ["search", "web", "internet"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search"
+    },
+    {
+      "name": "mcp-server-puppeteer",
+      "description": "Browser automation — navigate pages, take screenshots, extract content",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-puppeteer"],
+      "envVars": [],
+      "tags": ["browser", "scraping", "automation", "testing"],
+      "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer"
+    },
+    {
+      "name": "mcp-server-redis",
+      "description": "Read and write Redis keys, inspect data structures, run commands",
+      "command": "npx",
+      "args": ["-y", "mcp-server-redis"],
+      "envVars": ["REDIS_URL"],
+      "tags": ["database", "cache", "redis"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-linear",
+      "description": "Manage Linear issues — create, update, search tickets and projects",
+      "command": "npx",
+      "args": ["-y", "mcp-linear"],
+      "envVars": ["LINEAR_API_KEY"],
+      "tags": ["project-management", "issues", "linear"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-sentry",
+      "description": "Query Sentry errors — list issues, get stack traces, analyze trends",
+      "command": "npx",
+      "args": ["-y", "mcp-server-sentry"],
+      "envVars": ["SENTRY_AUTH_TOKEN", "SENTRY_ORG"],
+      "tags": ["observability", "errors", "monitoring", "sentry"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-aws",
+      "description": "Interact with AWS services — S3, Lambda, CloudWatch, EC2 and more",
+      "command": "npx",
+      "args": ["-y", "mcp-server-aws"],
+      "envVars": ["AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "AWS_REGION"],
+      "tags": ["aws", "cloud", "infrastructure"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-notion",
+      "description": "Read and write Notion pages, databases, and blocks",
+      "command": "npx",
+      "args": ["-y", "mcp-server-notion"],
+      "envVars": ["NOTION_API_KEY"],
+      "tags": ["notion", "docs", "knowledge-base"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-jira",
+      "description": "Manage Jira tickets — search, create, update issues and sprints",
+      "command": "npx",
+      "args": ["-y", "mcp-server-jira"],
+      "envVars": ["JIRA_URL", "JIRA_EMAIL", "JIRA_API_TOKEN"],
+      "tags": ["jira", "project-management", "issues"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "mcp-server-datadog",
+      "description": "Query Datadog metrics, logs, and monitors — investigate incidents from Claude",
+      "command": "npx",
+      "args": ["-y", "mcp-server-datadog"],
+      "envVars": ["DD_API_KEY", "DD_APP_KEY"],
+      "tags": ["observability", "monitoring", "metrics", "datadog"],
+      "homepage": "https://github.com/modelcontextprotocol/servers"
+    }
+  ]
+}

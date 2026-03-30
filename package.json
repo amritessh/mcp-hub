@@ -1,0 +1,20 @@
+{
+  "name": "mcp-hub",
+  "version": "0.1.0",
+  "description": "Community registry for MCP servers — install any MCP server into Claude Code with one command",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-hub": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -b --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
